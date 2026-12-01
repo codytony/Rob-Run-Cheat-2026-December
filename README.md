@@ -44,7 +44,6 @@
 | Loot ESP | Vehicle ESP |
 | Reveal Full Map | Show Player Names |
 | Show Player Health | Show Player Distance |
-| No Fog of War | |
 
 ---
 
@@ -58,7 +57,7 @@
 | No Fall Damage | Infinite Stamina |
 | No Slowdown | Ghost Mode / No Clip |
 | Fly Mode | Instant Fast Travel |
-| Save / Load Position | |
+
 
 ---
 
